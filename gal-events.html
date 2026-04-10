@@ -4,14 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Improve Your GRE Score with a Proven, Personalized System</title>
+    <title> Galvanize’s Future-Ready Study Abroad Sessions</title>
 
     <!-- DNS Prefetch & Preconnect for faster font loading -->
     <link rel="dns-prefetch" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <!-- Async Font Loading - Non-blocking -->
+    <!-- Async FImproveont Loading - Non-blocking -->
     <link rel="preload"
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
         as="style" onload="this.onload=null;this.rel='stylesheet'">
@@ -141,7 +141,7 @@
         .hero {
             background-color: var(--bg-navy);
             color: var(--text-white);
-            padding: 60px 0 100px;
+            padding: 60px 0 120px;
             position: relative;
             overflow: hidden;
         }
@@ -210,42 +210,134 @@
             display: block;
         }
 
-        /* Hero Carousel Styles */
-        .hero-carousel-container {
+        /* Hero Speaker Carousel Styles */
+        .hero-testimonial {
+            background-color: #eef2ff;
+            border-radius: 20px;
+            padding: 25px;
+            flex-direction: column;
             width: 100%;
-            max-width: 700px;
-            /* Increased width as requested */
-            overflow: hidden;
-            position: relative;
-            padding: 20px 0px;
-            /* Padding for shadows */
-            margin: -20px -10px;
-            /* Offset padding */
+            max-width: 620px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
-        .hero-carousel-track {
-            display: flex;
+        .hero-speaker-title {
+            color: var(--primary-blue);
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            text-align: center;
+            line-height: 32px;
+        }
+
+        .hero-carousel-container {
+            width: 100%;
+            overflow: hidden;
+            position: relative;
         }
 
         .hero-carousel-card {
             background: #fff;
-            padding: 25px;
-            display: flex;
-            flex-direction: column;
-            align-items: flex-start;
-            justify-content: center;
-            text-align: left;
-            color: #333;
+            padding: 15px;
             border-radius: 20px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
-        }
-
-        .hero-carousel-header {
             display: flex;
             align-items: center;
-            gap: 20px;
-            margin-bottom: 20px;
+            gap: 12px;
             width: 100%;
+            transition: transform 0.3s ease;
+        }
+
+        .hero-speaker-img-box {
+            flex-shrink: 0;
+            width: 160px;
+            height: 160px;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .hero-speaker-img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .hero-speaker-details {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            /* Space between text block and logo */
+            text-align: left;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .hero-speaker-info-text {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            /* Tight space between name and designation */
+        }
+
+        .hero-speaker-name {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin: 0;
+            line-height: 29px;
+        }
+
+        .hero-speaker-position {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--cta-magenta);
+            margin: 0;
+        }
+
+        .hero-speaker-logo {
+            width: auto;
+            height: 80px;
+            object-fit: contain;
+        }
+
+        @media (max-width: 1024px) {
+            .hero-testimonial {
+                padding: 30px;
+                max-width: 100%;
+            }
+
+            .hero-speaker-img-box {
+                width: 140px;
+                height: 140px;
+            }
+
+            .hero-speaker-title {
+                font-size: 30px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-carousel-card {
+                flex-direction: column;
+                text-align: center;
+                gap: 20px;
+                padding: 20px;
+            }
+
+            .hero-speaker-img-box {
+                margin: 0 auto;
+            }
+
+            .hero-speaker-details {
+                align-items: center;
+                text-align: center;
+            }
+
+            .hero-speaker-title {
+                font-size: 26px;
+            }
         }
 
         .hero-carousel-img {
@@ -310,7 +402,7 @@
             display: grid;
             grid-template-columns: repeat(3, 1fr);
             gap: 20px;
-            margin: -60px auto 0;
+            margin: -80px auto 0;
             max-width: 1062px;
             box-shadow: 0 15px 40px rgba(0, 0, 0, .1);
             text-align: center;
@@ -656,6 +748,12 @@
             border-radius: 20px;
             padding: 30px;
             text-align: center;
+            border: 2px solid transparent;
+            transition: all .3s ease;
+        }
+
+        .about-card:hover {
+            border: 2px solid #a0aeff;
         }
 
         .about-card img {
@@ -667,7 +765,7 @@
         }
 
         .about-card h3 {
-            font-size: 20px;
+            font-size: 22px;
             color: var(--primary-blue);
             margin-bottom: 10px;
             font-weight: 600;
@@ -993,7 +1091,7 @@
         }
 
         .benefit-card h3 {
-            font-size: 20px;
+            font-size: 22px;
             color: var(--primary-blue);
             margin-bottom: 10px;
             font-weight: 600;
@@ -1081,6 +1179,173 @@
             color: var(--text-dark);
             margin: 0;
         }
+
+        /* CONTACT FORM */
+        .contact-form {
+            padding: 60px 0;
+            background-color: var(--bg-navy);
+
+        }
+
+        .contact-form-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .contact-form-left {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .contact-form-left img {
+            width: 100%;
+            height: auto;
+        }
+
+        .contact-form-right form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .contact-form-right form .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .contact-form-right form .form-group label {
+            font-weight: 600;
+        }
+
+        .contact-form-right form .form-group input,
+        .contact-form-right form .form-group textarea {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .contact-form-right form .form-group input:focus,
+        .contact-form-right form .form-group textarea:focus {
+            outline: none;
+            border-color: var(--cta-magenta);
+        }
+
+        .contact-form-right form .btn-blue {
+            background-color: var(--cta-magenta);
+            color: #fff;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .contact-form-right form .btn-blue:hover {
+            background-color: var(--cta-magenta);
+        }
+
+        /* FAQ */
+        .faq-section {
+            padding: 60px 0;
+            background: #fff;
+        }
+
+        .section-header {
+            margin-bottom: 50px;
+        }
+
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .faq-title {
+            font-family: var(--font-heading);
+            font-size: 36px;
+            line-height: 48px;
+            font-weight: 600;
+            color: var(--primary-blue);
+            margin-bottom: 30px;
+        }
+
+        .faq-item {
+            background: var(--primary-blue);
+            margin-bottom: 18px;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 20px 50px 20px 20px;
+            font-size: 20px;
+            line-height: 30px;
+            font-weight: 400;
+            color: var(--text-white);
+            cursor: pointer;
+            position: relative;
+            transition: all 0.3s ease;
+            user-select: none;
+        }
+
+        .faq-question::after {
+            content: "›";
+            position: absolute;
+            right: 28px;
+            top: 50%;
+            transform: translateY(-50%) rotate(0deg);
+            font-size: 28px;
+            color: #fff;
+            font-weight: 400;
+            transition: transform 0.3s ease;
+            line-height: 1;
+        }
+
+        .faq-question.active::after {
+            content: "›";
+            transform: translateY(-50%) rotate(90deg);
+        }
+
+        .faq-answer {
+            background-color: var(--accent-blue);
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.4s ease;
+            padding: 0 28px;
+            font-size: 20px;
+            line-height: 30px;
+            font-weight: 400;
+            color: var(--primary-blue);
+        }
+
+        .faq-answer.active {
+            max-height: 1600px;
+            padding: 20px;
+        }
+
+
+        /* FAQ Layout */
+        .faq-layout {
+            display: grid;
+            grid-template-columns: 2fr 3fr;
+            gap: 20px;
+            align-items: start;
+        }
+
+        .faq-image-col img {
+            width: 100%;
+            max-width: 420px;
+            height: auto;
+            border-radius: 20px;
+            display: block;
+        }
+
+        .faq-layout .faq-container {
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+        }
     </style>
 </head>
 
@@ -1117,107 +1382,53 @@
                 <a href="#form" class="btn btn-magenta">Register Now</a>
             </div>
             <div class="hero-testimonial">
+                <h2 class="hero-speaker-title">Our Previous Speakers</h2>
                 <div class="hero-carousel-container hero-Slider">
                     <div class="hero-carousel-track swiper-wrapper" id="hero-carousel-track">
-                        <!-- Card 1: Antareep -->
+                        <!-- Speaker 1: J.r. McGrath -->
                         <div class="hero-carousel-card swiper-slide">
-                            <div class="hero-carousel-header">
-                                <img src="https://galvanizeme.com/wp-content/uploads/2026/03/toefl-antareep.webp"
-                                    alt="Antareep" class="hero-carousel-img">
-                                <div class="hero-carousel-info">
-                                    <h3 class="hero-carousel-name">Antareep</h3>
-                                    <p class="hero-carousel-country">India</p>
-                                    <div class="hero-carousel-score-box">
-                                        <div class="hero-carousel-score"><span>120</span>/120</div>
-                                    </div>
-                                </div>
+                            <div class="hero-speaker-img-box">
+                                <img src="https://galvanizeme.com/wp-content/uploads/2025/07/Rectangle-6385-3.png"
+                                    alt="Colleen Flynn Thapalia">
                             </div>
-                            <p class="hero-carousel-testimonial">I struggled to track my progress - Galvanize's mock
-                                tests and analytics showed me exactly where to improve.</p>
+                            <div class="hero-speaker-details">
+                                <div class="hero-speaker-info-text">
+                                    <h3 class="hero-speaker-name">J.r. McGrath</h3>
+                                    <p class="hero-speaker-position">Executive Director Admissions</p>
+                                </div>
+                                <img src="https://galvanizeme.com/wp-content/uploads/2025/08/gh.jpg"
+                                    alt="Clarkson University" class="hero-speaker-logo">
+                            </div>
                         </div>
-                        <!-- Card 2: Osheen -->
+                        <!-- Speaker 2: Colleen Flynn Thapalia -->
                         <div class="hero-carousel-card swiper-slide">
-                            <div class="hero-carousel-header">
-                                <img src="https://galvanizeme.com/wp-content/uploads/2026/03/toefl-osheen.webp"
-                                    alt="Osheen" class="hero-carousel-img">
-                                <div class="hero-carousel-info">
-                                    <h3 class="hero-carousel-name">Osheen</h3>
-                                    <p class="hero-carousel-country">India</p>
-                                    <div class="hero-carousel-score-box">
-                                        <div class="hero-carousel-score"><span>119</span>/120</div>
-                                    </div>
-                                </div>
+                            <div class="hero-speaker-img-box">
+                                <img src="https://galvanizeme.com/wp-content/uploads/2025/08/aer.png"
+                                    alt="Colleen Flynn Thapalia">
                             </div>
-                            <p class="hero-carousel-testimonial">Galvanize's TOEFL prep was truly effective - their well
-                                - structured tests and personalized feedback helped me identify my strengths and
-                                weaknesses and significantly improve my score.</p>
+                            <div class="hero-speaker-details">
+                                <div class="hero-speaker-info-text">
+                                    <h3 class="hero-speaker-name">Colleen Flynn Thapalia</h3>
+                                    <p class="hero-speaker-position">Senior Admissions Director</p>
+                                </div>
+                                <img src="https://galvanizeme.com/wp-content/uploads/2025/08/ae1.jpg"
+                                    alt="Clarkson University" class="hero-speaker-logo">
+                            </div>
                         </div>
-                        <!-- Card 3: Akshay -->
+                        <!-- Speaker 1: Colleen Flynn Thapalia -->
                         <div class="hero-carousel-card swiper-slide">
-                            <div class="hero-carousel-header">
-                                <img src="https://galvanizeme.com/wp-content/uploads/2026/03/toefl-akshay.webp"
-                                    alt="Akshay" class="hero-carousel-img">
-                                <div class="hero-carousel-info">
-                                    <h3 class="hero-carousel-name">Akshay</h3>
-                                    <p class="hero-carousel-country">India</p>
-                                    <div class="hero-carousel-score-box">
-                                        <div class="hero-carousel-score"><span>116</span>/120</div>
-                                    </div>
-                                </div>
+                            <div class="hero-speaker-img-box">
+                                <img src="https://galvanizeme.com/wp-content/uploads/2025/08/Rectangle-6385-1.png"
+                                    alt="Colleen Flynn Thapalia">
                             </div>
-                            <p class="hero-carousel-testimonial">The TOEFL prep at Galvanize was well - organized and
-                                practice-driven, making my preparation extremely effective, while their personalized
-                                feedback helped me improve with clarity and confidence.</p>
-                        </div>
-                        <!-- Card 1: Antareep -->
-                        <div class="hero-carousel-card swiper-slide">
-                            <div class="hero-carousel-header">
-                                <img src="https://galvanizeme.com/wp-content/uploads/2026/03/toefl-antareep.webp"
-                                    alt="Antareep" class="hero-carousel-img">
-                                <div class="hero-carousel-info">
-                                    <h3 class="hero-carousel-name">Antareep</h3>
-                                    <p class="hero-carousel-country">India</p>
-                                    <div class="hero-carousel-score-box">
-                                        <div class="hero-carousel-score"><span>120</span>/120</div>
-                                    </div>
+                            <div class="hero-speaker-details">
+                                <div class="hero-speaker-info-text">
+                                    <h3 class="hero-speaker-name">Mary Theresa</h3>
+                                    <p class="hero-speaker-position">Associate Director</p>
                                 </div>
+                                <img src="https://galvanizeme.com/wp-content/uploads/2025/08/wd-1.jpg"
+                                    alt="Clarkson University" class="hero-speaker-logo">
                             </div>
-                            <p class="hero-carousel-testimonial">I struggled to track my progress - Galvanize's mock
-                                tests and analytics showed me exactly where to improve.</p>
-                        </div>
-                        <!-- Card 2: Osheen -->
-                        <div class="hero-carousel-card swiper-slide">
-                            <div class="hero-carousel-header">
-                                <img src="https://galvanizeme.com/wp-content/uploads/2026/03/toefl-osheen.webp"
-                                    alt="Osheen" class="hero-carousel-img">
-                                <div class="hero-carousel-info">
-                                    <h3 class="hero-carousel-name">Osheen</h3>
-                                    <p class="hero-carousel-country">India</p>
-                                    <div class="hero-carousel-score-box">
-                                        <div class="hero-carousel-score"><span>119</span>/120</div>
-                                    </div>
-                                </div>
-                            </div>
-                            <p class="hero-carousel-testimonial">Galvanize's TOEFL prep was truly effective - their well
-                                - structured tests and personalized feedback helped me identify my strengths and
-                                weaknesses and significantly improve my score.</p>
-                        </div>
-                        <!-- Card 3: Akshay -->
-                        <div class="hero-carousel-card swiper-slide">
-                            <div class="hero-carousel-header">
-                                <img src="https://galvanizeme.com/wp-content/uploads/2026/03/toefl-akshay.webp"
-                                    alt="Akshay" class="hero-carousel-img">
-                                <div class="hero-carousel-info">
-                                    <h3 class="hero-carousel-name">Akshay</h3>
-                                    <p class="hero-carousel-country">India</p>
-                                    <div class="hero-carousel-score-box">
-                                        <div class="hero-carousel-score"><span>116</span>/120</div>
-                                    </div>
-                                </div>
-                            </div>
-                            <p class="hero-carousel-testimonial">The TOEFL prep at Galvanize was well - organized and
-                                practice-driven, making my preparation extremely effective, while their personalized
-                                feedback helped me improve with clarity and confidence.</p>
                         </div>
                     </div>
                 </div>
@@ -1556,6 +1767,83 @@
             </div>
         </div>
     </section>
+    <!-- CONTACT FORM -->
+
+    <section class="contact-form" id="contact-form">
+        <div class="container">
+            <div class="contact-form-wrapper">
+                <div class="contact-form-left">
+                    <img src="https://galvanizeme.com/wp-content/uploads/2025/07/Rectangle-6371-1.png">
+                </div>
+                <div class="contact-form-right">
+                    <form action="">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Enter your message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-blue">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-light faq-section">
+        <div class="container">
+            <div class="faq-layout">
+                <div class="faq-image-col">
+                    <img src="https://galvanizeme.com/wp-content/uploads/2025/07/Rectangle-5884.png"
+                        alt="SAT Sample Test FAQ" loading="lazy">
+                </div>
+                <div class="faq-container">
+                    <h2 class="faq-title">Frequently Asked Questions</h2>
+                    <div class="faq-item">
+                        <div class="faq-question">1. Are all Galvanize events free to attend?</div>
+                        <div class="faq-answer">Yes, all our sessions are completely free of cost. However, prior
+                            registration is mandatory to secure your spot and receive event updates.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">2. Do I need to register separately for each event?</div>
+                        <div class="faq-answer">No, a single registration is sufficient. When filling out the
+                            registration form, you can select “All the Above” under “Sessions interested in” to receive
+                            notifications and access to all upcoming events.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">3. Who can attend these events?</div>
+                        <div class="faq-answer">Our events are open to a wide audience: undergraduate and graduate
+                            students from all disciplines, students preparing for exams like GRE, IELTS, TOEFL, or SAT,
+                            recent graduates, and parents interested in study abroad opportunities for their children.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">4. What topics and benefits do the events cover?</div>
+                        <div class="faq-answer">Events include master classes for test prep (GRE, IELTS, TOEFL),
+                            admissions guidance, and live sessions with university representatives. Attendees gain
+                            expert insights, personalized guidance, and opportunities to connect with top universities
+                            and receive exclusive goodies.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">5. How do I join the sessions after registering?
+                        </div>
+                        <div class="faq-answer">Once you register, you’ll receive detailed instructions via email on how
+                            to join the live sessions. All necessary links and access information will be provided to
+                            ensure a smooth event experience.</div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
 
 
 
@@ -1651,6 +1939,18 @@
                             spaceBetween: 30
                         }
                     }
+                });
+
+
+                /* FAQ Toggle */
+                document.querySelectorAll('.faq-question').forEach(function (question) {
+                    question.addEventListener('click', function () {
+                        var answer = this.nextElementSibling;
+                        var isActive = this.classList.contains('active');
+                        document.querySelectorAll('.faq-question').forEach(function (q) { q.classList.remove('active'); });
+                        document.querySelectorAll('.faq-answer').forEach(function (a) { a.classList.remove('active'); });
+                        if (!isActive) { this.classList.add('active'); answer.classList.add('active'); }
+                    });
                 });
 
                 const counters = $$('.counter'); function aC() { counters.forEach(c => { function uC() { const t = parseFloat(c.dataset.target), sf = c.dataset.suffix || '', ct = parseFloat(c.innerText.replace(sf, '').replace('%', '')) || 0, inc = t > 10 ? t / 100 : .1; if (ct < t) { let n = ct + inc; if (n > t) n = t; c.innerText = (t % 1 === 0 ? Math.ceil(n) : n.toFixed(1)) + sf; setTimeout(uC, 15) } else { c.innerText = t + sf } } uC() }) } const obs = new IntersectionObserver(e => { e.forEach(en => { if (en.isIntersecting) { aC(); obs.unobserve(en.target) } }) }, { threshold: .5 }); const sb = $('.stats-bar'); if (sb) obs.observe(sb); $$('.accordion-header').forEach(h => { h.addEventListener('click', function () { const it = this.parentElement, ic = this.querySelector('.accordion-icon'); it.classList.toggle('active'); ic.textContent = it.classList.contains('active') ? '-' : '+' }) }); $$('.btn-dropdown').forEach(btn => { btn.addEventListener('click', function () { const card = this.closest('.event-card'); card.classList.toggle('active'); }) }); const vM = $('#video-modal'), vIf = $('#video-modal-iframe'), mC = $('#video-modal-close'), vTr = $$('.video-trigger'); if (vM && vIf && mC) { vTr.forEach(t => t.addEventListener('click', e => { e.preventDefault(); const u = t.getAttribute('href'); let vId = ''; if (u.includes('youtube.com/watch?v=')) vId = u.split('v=')[1].split('&')[0]; else if (u.includes('youtu.be/')) vId = u.split('youtu.be/')[1].split('?')[0]; if (vId) { vIf.src = `https://www.youtube.com/embed/${vId}?autoplay=1`; vM.style.display = 'flex'; d.body.style.overflow = 'hidden' } })); const cM = () => { vM.style.display = 'none'; vIf.src = ''; d.body.style.overflow = 'auto' }; mC.addEventListener('click', cM); window.addEventListener('click', e => { if (e.target === vM) cM() }); window.addEventListener('keydown', e => { if (e.key === 'Escape' && vM.style.display === 'flex') cM() }) }
