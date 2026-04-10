@@ -1,0 +1,1421 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Improve Your GRE Score with a Proven, Personalized System</title>
+
+    <!-- DNS Prefetch & Preconnect for faster font loading -->
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Async Font Loading - Non-blocking -->
+    <link rel="preload"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
+        as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap">
+    </noscript>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- Critical CSS - Inlined for above-the-fold content -->
+    <style>
+        :root {
+            --bg-navy: #13217c;
+            --primary-blue: #3b5bff;
+            --cta-magenta: #cc00cc;
+            --accent-blue: #e6ebff;
+            --text-white: #fffdfe;
+            --text-dark: #333;
+            --text-gray: #808080;
+            --success-green: #2d8a4e;
+            --font-heading: 'Poppins', sans-serif;
+            --font-body: 'Inter', sans-serif;
+            --container-width: 1920px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--text-dark);
+            line-height: 1.5;
+            background-color: #e6ebff;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+        }
+
+        h2.section-title {
+            font-size: 36px;
+            line-height: 48px;
+            color: var(--primary-blue);
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: var(--container-width);
+            padding: 0 80px;
+            margin: 0 auto;
+        }
+
+        section {
+            display: flex;
+            justify-content: center;
+            padding: 60px 0;
+        }
+
+        .section-for-desktop {
+            display: flex;
+            justify-content: center;
+            padding: 60px 0;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 32px;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all .3s ease;
+            border: none;
+            font-family: var(--font-heading);
+            font-size: 18px;
+        }
+
+        .btn-magenta {
+            background-color: var(--cta-magenta);
+            color: var(--text-white);
+        }
+
+        .btn-magenta:hover {
+            background-color: #a600a6;
+        }
+
+        .btn-blue {
+            background-color: var(--primary-blue);
+            border-radius: 10px;
+            font-size: 18px;
+            color: var(--text-white);
+        }
+
+        .btn-blue:hover {
+            background-color: #13217c;
+        }
+
+        .btn-ghost-blue {
+            background: 0 0;
+            border: 2px solid #3b5bff;
+            color: #3b5bff;
+        }
+
+        .btn-ghost-blue:hover {
+            background-color: #3b5bff;
+            color: #fffdfe;
+        }
+
+        section {
+            padding: 0 0 0px;
+        }
+
+        .hero {
+            background-color: var(--bg-navy);
+            color: var(--text-white);
+            padding: 60px 0 100px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero .container {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .hero-content,
+        .hero-testimonial {
+            min-width: 0;
+        }
+
+        .hero-content h1 {
+            font-size: 42px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            overflow-wrap: break-word;
+        }
+
+        .hero-content p {
+            font-family: var(--font-heading);
+            font-weight: 500;
+            font-size: 22px;
+            line-height: 30px;
+            margin-bottom: 20px;
+            overflow-wrap: break-word;
+        }
+
+        .hero-features {
+            list-style: none;
+            margin-bottom: 30px;
+        }
+
+        .hero-feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 20px;
+            font-size: 18px;
+            flex-wrap: nowrap;
+        }
+
+        .hero-feature-item svg {
+            color: var(--success-green);
+            flex-shrink: 0;
+            margin-top: 3px;
+        }
+
+        .hero-testimonial {
+            flex: 1;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+        }
+
+        .hero-img {
+            width: 100%;
+            max-width: 480px;
+            height: auto;
+            border-radius: 20px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Hero Carousel Styles */
+        .hero-carousel-container {
+            width: 100%;
+            max-width: 700px;
+            /* Increased width as requested */
+            overflow: hidden;
+            position: relative;
+            padding: 20px 0px;
+            /* Padding for shadows */
+            margin: -20px -10px;
+            /* Offset padding */
+        }
+
+        .hero-carousel-track {
+            display: flex;
+        }
+
+        .hero-carousel-card {
+            background: #fff;
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: center;
+            text-align: left;
+            color: #333;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .hero-carousel-header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 20px;
+            width: 100%;
+        }
+
+        .hero-carousel-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #fecdec;
+            flex-shrink: 0;
+        }
+
+        .hero-carousel-info {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .hero-carousel-name {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-dark);
+            font-family: var(--font-body);
+            margin: 0;
+        }
+
+        .hero-carousel-country {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--cta-magenta);
+            margin: 0;
+        }
+
+        .hero-carousel-score-box {
+            border: 2px dashed var(--cta-magenta);
+            border-radius: 12px;
+            padding: 10px 20px;
+            width: fit-content;
+            margin-top: 5px;
+        }
+
+        .hero-carousel-score {
+            font-size: 28px;
+            font-weight: 700;
+            color: #333;
+        }
+
+        .hero-carousel-score span {
+            color: var(--cta-magenta);
+        }
+
+        .hero-carousel-testimonial {
+            font-size: 18px;
+            line-height: 29px;
+            color: var(--text-dark);
+            font-weight: 400;
+        }
+
+        .stats-bar {
+            background: var(--text-white);
+            border-radius: 20px;
+            padding: 30px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin: -60px auto 0;
+            max-width: 1062px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, .1);
+            text-align: center;
+            position: relative;
+            z-index: 20;
+        }
+
+        .stat-item h2 {
+            font-size: 40px;
+            color: var(--bg-navy);
+            margin-bottom: 4px;
+            font-weight: 600;
+        }
+
+        .stat-item p {
+            font-size: 15px;
+            color: #333;
+            line-height: 1.4;
+            max-width: 180px;
+            margin: 0 auto;
+        }
+
+        .stat-item p span {
+            color: var(--cta-magenta);
+            font-weight: 600;
+        }
+    </style>
+
+    <!-- Below-fold CSS - Loaded async -->
+    <style>
+        .aces {
+            background-color: var(--accent-blue);
+            padding: 60px 0;
+            overflow: hidden;
+        }
+
+        .aces-carousel-container {
+            width: 100%;
+            overflow: hidden;
+            margin-top: 30px;
+            position: relative;
+            padding: 20px 0;
+        }
+
+        .aces-track {
+            /* Let Swiper handle layout */
+        }
+
+        .ace-card {
+            background: var(--text-white);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            position: relative;
+        }
+
+        .ace-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            object-fit: cover;
+            border: 3px solid #fecdec;
+        }
+
+        .ace-name {
+            font-size: 20px;
+            margin-bottom: 6px;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .ace-country {
+            color: var(--cta-magenta);
+            font-size: 18px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .ace-score {
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--text-dark);
+            background: #fff;
+            padding: 10px 20px;
+            border-radius: 12px;
+            display: inline-block;
+            border: 2px dashed var(--cta-magenta);
+            width: fit-content;
+        }
+
+        .ace-score span {
+            color: var(--cta-magenta);
+        }
+
+        .why-galvanize {
+            background-color: var(--text-white);
+            padding: 60px 0;
+        }
+
+        .why-galvanize h2 {
+            font-size: 36px;
+            color: var(--primary-blue);
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .features-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .feature-card {
+            background: var(--accent-blue);
+            border-radius: 20px;
+            padding: 30px 30px;
+            text-align: center;
+            transition: all .2s ease;
+            border: 2px solid transparent;
+            flex: 0 1 calc((100% - 60px) / 3);
+        }
+
+        .feature-card:hover {
+            border: 2px solid #a0aeff;
+        }
+
+        .feature-icon-box {
+            width: 96px;
+            height: 96px;
+            margin: 0 auto 24px;
+            background: var(--text-white);
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .feature-icon-box img {
+            width: 64px;
+            height: 64px;
+            object-fit: contain;
+        }
+
+        .feature-card h3 {
+            font-size: 22px;
+            color: var(--primary-blue);
+            margin-bottom: 16px;
+        }
+
+        .feature-card p {
+            font-size: 18px;
+            color: #333;
+            line-height: 29px;
+        }
+
+
+        @media (max-width:1024px) {
+            .container {
+                padding: 0 40px;
+            }
+
+
+            .hero .container {
+                grid-template-columns: 1.1fr 1fr;
+                gap: 30px;
+            }
+
+            .hero-content h1 {
+                font-size: 38px;
+            }
+
+            .hero-content p {
+                font-size: 16px;
+                margin-bottom: 20px;
+            }
+
+            .hero-feature-item {
+                font-size: 16px;
+                gap: 10px;
+                margin-bottom: 20px;
+            }
+
+            .hero-features {
+                margin-bottom: 30px;
+            }
+
+            .hero-img {
+                max-width: 380px;
+            }
+
+            .feature-card {
+                flex: 0 1 calc((100% - 30px) / 2);
+            }
+
+        }
+
+        @media (max-width:768px) {
+
+            nav button,
+            nav a {
+                padding: 10px 14px;
+            }
+
+            .container {
+                padding: 0 20px;
+            }
+
+            .aces,
+            .why-galvanize {}
+
+            h2.section-title {
+                font-size: 24px;
+                line-height: 38px;
+                margin-bottom: 10px;
+            }
+
+            .hero {
+                padding: 40px 0 250px;
+            }
+
+            .hero .container {
+                grid-template-columns: 1fr;
+                gap: 30px;
+                text-align: left;
+                padding: 0 20px;
+            }
+
+            .hero-content h1 {
+                font-size: 36px;
+                line-height: 42px;
+                text-align: left;
+                width: 100%;
+                overflow-wrap: break-word;
+                word-break: break-word;
+                white-space: normal !important;
+            }
+
+            .hero-content p {
+                font-size: 20px;
+                margin-bottom: 20px;
+            }
+
+            .hero-feature-item {
+                font-size: 16px;
+                margin-bottom: 20px;
+            }
+
+            .hero-testimonial {
+                width: 100%;
+                justify-content: center;
+                margin-top: 30px;
+            }
+
+            .hero-carousel-header {
+                flex-direction: column;
+                text-align: center;
+                gap: 15px;
+            }
+
+            .hero-carousel-info {
+                align-items: center;
+            }
+
+            .hero-carousel-score-box {
+                margin: 5px auto 0;
+            }
+
+            .hero-carousel-name {
+                font-size: 18px;
+            }
+
+            .hero-carousel-country {
+                font-size: 18px;
+            }
+
+            .hero-carousel-testimonial {
+                text-align: left;
+            }
+
+            .hero-img {
+                max-width: 100%;
+                border-radius: 12px;
+            }
+
+            .stats-bar {
+                grid-template-columns: 1fr;
+                margin-top: 20px;
+            }
+
+            .feature-card {
+                flex: 0 1 100%;
+            }
+
+            .stat-item p {
+                font-size: 16px;
+                line-height: 26px;
+                max-width: 200px;
+            }
+
+            .ace-name {
+                font-size: 18px;
+                line-height: 29px;
+            }
+
+            .ace-country {
+                font-size: 16px;
+                line-height: 26px;
+            }
+
+            .stats-bar {
+                margin-top: -200px;
+            }
+
+            .feature-card h3 {
+                font-size: 20px;
+            }
+
+            .feature-card p {
+                font-size: 18px;
+            }
+
+
+        }
+
+        /* About Events Section */
+        .about-events {
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .about-card {
+            background: #fff;
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .about-card img {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+            margin: 0 auto 20px;
+            display: block;
+        }
+
+        .about-card h3 {
+            font-size: 20px;
+            color: var(--primary-blue);
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .about-card p {
+            font-size: 18px;
+            color: var(--text-dark);
+            line-height: 29px;
+            margin: 0;
+        }
+
+        .about-events-footer {
+            margin-top: 30px;
+        }
+
+        .about-events-footer p {
+            font-size: 20px;
+            line-height: 30px;
+            color: var(--text-dark);
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 1024px) {
+            .about-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .about-events {
+                padding: 40px 0;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Upcoming Events Section */
+        .upcoming-events {
+            padding: 60px 0;
+            background-color: var(--text-white);
+        }
+
+        .upcoming-events .section-title {
+            margin-bottom: 40px;
+        }
+
+        .events-list {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            max-width: 1062px;
+            margin: 0 auto;
+        }
+
+        .event-card {
+            display: flex;
+            background-color: var(--accent-blue);
+            border-radius: 20px;
+            padding: 30px;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .event-left {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .event-title {
+            font-size: 24px;
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+            line-height: 1.4;
+            font-weight: 700;
+        }
+
+        .event-details {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .event-details p {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 16px;
+            font-weight: 600;
+            color: #475569;
+            margin: 0;
+        }
+
+        .event-details p svg {
+            color: #3b5bff;
+            flex-shrink: 0;
+        }
+
+        .event-actions {
+            display: flex;
+            gap: 15px;
+        }
+
+        .event-actions .btn {
+            font-size: 16px;
+            padding: 10px 24px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            border-radius: 6px;
+        }
+
+        .btn-dropdown {
+            border: 1px solid #aebfff;
+            background-color: transparent;
+            color: var(--primary-blue);
+            transition: all .2s;
+        }
+
+        .btn-dropdown:hover {
+            background-color: #d6dfff;
+        }
+
+        .event-right {
+            width: 320px;
+            flex-shrink: 0;
+        }
+
+        .speaker-card {
+            background-color: #fff;
+            border-radius: 20px;
+            padding: 30px 20px;
+            width: 100%;
+            text-align: center;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .speaker-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 3px solid #fecdec;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        .speaker-name {
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        .speaker-title {
+            font-size: 14px;
+            color: var(--cta-magenta);
+            font-weight: 700;
+            margin: 0;
+        }
+
+        .speaker-ribbon {
+            position: absolute;
+            top: -10px;
+            right: 20px;
+            background-color: var(--cta-magenta);
+            color: #fff;
+            padding: 12px 10px 20px;
+            width: 75px;
+            font-size: 14px;
+            font-weight: 700;
+            text-align: center;
+            line-height: 1.2;
+            z-index: 10;
+            clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 85%, 0 100%);
+            border-radius: 8px 8px 0 0;
+        }
+
+        @media (max-width: 768px) {
+            .event-card {
+                flex-direction: column;
+            }
+
+            .event-right {
+                width: 100%;
+            }
+
+            .event-actions {
+                flex-direction: column;
+            }
+
+            .event-actions .btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Hero Section -->
+    <header class="hero section-for-desktop">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Galvanize’s Future-Ready Study Abroad Sessions</h1>
+                <p>Discover, Learn, and Connect: Attend Our Live Events</p>
+                <ul class="hero-features">
+                    <li class="hero-feature-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        Connect Live With Top University Experts And Leaders
+                    </li>
+                    <li class="hero-feature-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        Access Free Masterclasses, Admissions Insights, Exclusive Goodies Instantly
+                    </li>
+                    <li class="hero-feature-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        Discover Study Abroad Secrets From World-Renowned Speakers Today
+                    </li>
+                </ul>
+                <a href="#form" class="btn btn-magenta">Register Now</a>
+            </div>
+            <div class="hero-testimonial">
+                <div class="hero-carousel-container hero-Slider">
+                    <div class="hero-carousel-track swiper-wrapper" id="hero-carousel-track">
+                        <!-- Card 1: Antareep -->
+                        <div class="hero-carousel-card swiper-slide">
+                            <div class="hero-carousel-header">
+                                <img src="https://galvanizeme.com/wp-content/uploads/2026/03/toefl-antareep.webp"
+                                    alt="Antareep" class="hero-carousel-img">
+                                <div class="hero-carousel-info">
+                                    <h3 class="hero-carousel-name">Antareep</h3>
+                                    <p class="hero-carousel-country">India</p>
+                                    <div class="hero-carousel-score-box">
+                                        <div class="hero-carousel-score"><span>120</span>/120</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="hero-carousel-testimonial">I struggled to track my progress - Galvanize's mock
+                                tests and analytics showed me exactly where to improve.</p>
+                        </div>
+                        <!-- Card 2: Osheen -->
+                        <div class="hero-carousel-card swiper-slide">
+                            <div class="hero-carousel-header">
+                                <img src="https://galvanizeme.com/wp-content/uploads/2026/03/toefl-osheen.webp"
+                                    alt="Osheen" class="hero-carousel-img">
+                                <div class="hero-carousel-info">
+                                    <h3 class="hero-carousel-name">Osheen</h3>
+                                    <p class="hero-carousel-country">India</p>
+                                    <div class="hero-carousel-score-box">
+                                        <div class="hero-carousel-score"><span>119</span>/120</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="hero-carousel-testimonial">Galvanize's TOEFL prep was truly effective - their well
+                                - structured tests and personalized feedback helped me identify my strengths and
+                                weaknesses and significantly improve my score.</p>
+                        </div>
+                        <!-- Card 3: Akshay -->
+                        <div class="hero-carousel-card swiper-slide">
+                            <div class="hero-carousel-header">
+                                <img src="https://galvanizeme.com/wp-content/uploads/2026/03/toefl-akshay.webp"
+                                    alt="Akshay" class="hero-carousel-img">
+                                <div class="hero-carousel-info">
+                                    <h3 class="hero-carousel-name">Akshay</h3>
+                                    <p class="hero-carousel-country">India</p>
+                                    <div class="hero-carousel-score-box">
+                                        <div class="hero-carousel-score"><span>116</span>/120</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="hero-carousel-testimonial">The TOEFL prep at Galvanize was well - organized and
+                                practice-driven, making my preparation extremely effective, while their personalized
+                                feedback helped me improve with clarity and confidence.</p>
+                        </div>
+                        <!-- Card 1: Antareep -->
+                        <div class="hero-carousel-card swiper-slide">
+                            <div class="hero-carousel-header">
+                                <img src="https://galvanizeme.com/wp-content/uploads/2026/03/toefl-antareep.webp"
+                                    alt="Antareep" class="hero-carousel-img">
+                                <div class="hero-carousel-info">
+                                    <h3 class="hero-carousel-name">Antareep</h3>
+                                    <p class="hero-carousel-country">India</p>
+                                    <div class="hero-carousel-score-box">
+                                        <div class="hero-carousel-score"><span>120</span>/120</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="hero-carousel-testimonial">I struggled to track my progress - Galvanize's mock
+                                tests and analytics showed me exactly where to improve.</p>
+                        </div>
+                        <!-- Card 2: Osheen -->
+                        <div class="hero-carousel-card swiper-slide">
+                            <div class="hero-carousel-header">
+                                <img src="https://galvanizeme.com/wp-content/uploads/2026/03/toefl-osheen.webp"
+                                    alt="Osheen" class="hero-carousel-img">
+                                <div class="hero-carousel-info">
+                                    <h3 class="hero-carousel-name">Osheen</h3>
+                                    <p class="hero-carousel-country">India</p>
+                                    <div class="hero-carousel-score-box">
+                                        <div class="hero-carousel-score"><span>119</span>/120</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="hero-carousel-testimonial">Galvanize's TOEFL prep was truly effective - their well
+                                - structured tests and personalized feedback helped me identify my strengths and
+                                weaknesses and significantly improve my score.</p>
+                        </div>
+                        <!-- Card 3: Akshay -->
+                        <div class="hero-carousel-card swiper-slide">
+                            <div class="hero-carousel-header">
+                                <img src="https://galvanizeme.com/wp-content/uploads/2026/03/toefl-akshay.webp"
+                                    alt="Akshay" class="hero-carousel-img">
+                                <div class="hero-carousel-info">
+                                    <h3 class="hero-carousel-name">Akshay</h3>
+                                    <p class="hero-carousel-country">India</p>
+                                    <div class="hero-carousel-score-box">
+                                        <div class="hero-carousel-score"><span>116</span>/120</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="hero-carousel-testimonial">The TOEFL prep at Galvanize was well - organized and
+                                practice-driven, making my preparation extremely effective, while their personalized
+                                feedback helped me improve with clarity and confidence.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Stats Bar -->
+    <section>
+        <div class="container">
+            <div class="stats-bar" style="position:relative;z-index:20">
+                <div class="stat-item">
+                    <h2 class="counter" data-target="1000" data-suffix="+">0</h2>
+                    <p>total no. of <span>Events conducted</span></p>
+                </div>
+                <div class="stat-item">
+                    <h2 class="counter" data-target="50" data-suffix="K +">0</h2>
+                    <p>total <span>attendees</span> worldwide</p>
+                </div>
+                <div class="stat-item">
+                    <h2 class="counter" data-target="100" data-suffix="+">0</h2>
+                    <p><span>Universities</span> trust and participate in our events</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Events Section -->
+    <section class="about-events">
+        <div class="container">
+            <h2 class="section-title">About Galvanize Events</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <img src="https://galvanizeme.com/wp-content/uploads/2025/08/a1.png"
+                        alt="Global University Connect">
+                    <h3>Global University Connect</h3>
+                    <p>Global education at your fingertips, University representatives reveal admission and scholarship
+                        secrets!</p>
+                </div>
+                <div class="about-card">
+                    <img src="https://galvanizeme.com/wp-content/uploads/2025/08/a2.png"
+                        alt="Premium Admissions Webinar">
+                    <h3>Premium Admissions Webinar</h3>
+                    <p>Transform your future abroad, learn university requirements, applications, and lucrative career
+                        pathways!</p>
+                </div>
+                <div class="about-card">
+                    <img src="https://galvanizeme.com/wp-content/uploads/2025/08/a3.png"
+                        alt="SAT, GRE, TOEFL & IELTS Master Classes">
+                    <h3>SAT, GRE, TOEFL & IELTS Master Classes</h3>
+                    <p>Ace standardized tests, discover proven strategies, time management tips, and error-avoiding
+                        techniques!</p>
+                </div>
+            </div>
+            <div class="about-events-footer">
+                <p>Register once to unlock access to all our upcoming events.</p>
+                <a href="#form" class="btn btn-blue">Register Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Events Section -->
+    <section class="upcoming-events">
+        <div class="container">
+            <h2 class="section-title">Upcoming Events</h2>
+
+            <div class="events-list">
+                <!-- Card 1 -->
+                <div class="event-card">
+                    <div class="event-left">
+                        <h3 class="event-title">Study Abroad 2027: Visa, Tariffs & Policy Changes - What Students Must
+                            Do NOW</h3>
+                        <div class="event-details">
+                            <p><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg> Friday, 17th April 2026</p>
+                            <p><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg> 7 PM (IST)</p>
+                            <p><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg> Online</p>
+                        </div>
+                        <div class="event-actions">
+                            <a href="#form" class="btn btn-blue">Register Now</a>
+                            <button class="btn btn-ghost-blue btn-dropdown">More about this event <svg width="14"
+                                    height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg></button>
+                        </div>
+                    </div>
+                    <div class="event-right">
+                        <div class="speaker-card">
+                            <div class="speaker-ribbon">For<br>Masters</div>
+                            <img src="https://galvanizeme.com/wp-content/uploads/2025/11/Shanthi-Mohan.png"
+                                alt="Shanthi Mohan" class="speaker-img">
+                            <h4 class="speaker-name">Shanthi Mohan</h4>
+                            <p class="speaker-title">Former EducationUSA Advisor</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="event-card">
+                    <div class="event-left">
+                        <h3 class="event-title">Emerging Study Destinations 2026-2027: Japan & Taiwan - Affordable
+                            Education, Scholarships & Future-Ready Careers</h3>
+                        <div class="event-details">
+                            <p><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg> Friday, 24th April 2026</p>
+                            <p><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg> 7:00 PM (IST)</p>
+                            <p><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg> Online</p>
+                        </div>
+                        <div class="event-actions">
+                            <a href="#form" class="btn btn-blue">Register Now</a>
+                            <button class="btn btn-ghost-blue btn-dropdown">More about this event <svg width="14"
+                                    height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg></button>
+                        </div>
+                    </div>
+                    <div class="event-right">
+                        <div class="speaker-card">
+                            <div class="speaker-ribbon">For<br>Masters</div>
+                            <img src="https://galvanizeme.com/wp-content/uploads/2025/11/Shanthi-Mohan.png"
+                                alt="Shanthi Mohan" class="speaker-img">
+                            <h4 class="speaker-name">Shanthi Mohan</h4>
+                            <p class="speaker-title">Former EducationUSA Advisor</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aces Section -->
+    <section class="aces">
+        <div class="container">
+            <h2 class="section-title">Where Strong Preparation Meets
+                Stellar Scores</h2>
+            <div class="aces-carousel-container swiper aces-Slider">
+                <div class="aces-track swiper-wrapper">
+                    <div class="ace-card swiper-slide">
+                        <img src="https://galvanizeme.com/wp-content/uploads/2026/02/gre-siddharth.webp" alt="Siddharth"
+                            class="ace-img" width="120" height="120" loading="lazy">
+                        <h4 class="ace-name">Siddharth</h4>
+                        <p class="ace-country">India</p>
+                        <div class="ace-score"><span>336</span>/340</div>
+                    </div>
+                    <div class="ace-card swiper-slide">
+                        <img src="https://galvanizeme.com/wp-content/uploads/2026/02/gre-zihad.webp" alt="Zihad"
+                            class="ace-img" width="120" height="120" loading="lazy">
+                        <h4 class="ace-name">Zihad</h4>
+                        <p class="ace-country">Bangladesh</p>
+                        <div class="ace-score"><span>336</span>/340</div>
+                    </div>
+                    <div class="ace-card swiper-slide">
+                        <img src="https://galvanizeme.com/wp-content/uploads/2026/02/gre-lakshmi.webp" alt="Lakshmi"
+                            class="ace-img" width="120" height="120" loading="lazy">
+                        <h4 class="ace-name">Lakshmi</h4>
+                        <p class="ace-country">India</p>
+                        <div class="ace-score"><span>335</span>/340</div>
+                    </div>
+                    <div class="ace-card swiper-slide">
+                        <img src="https://galvanizeme.com/wp-content/uploads/2026/02/gre-antardeep.webp" alt="Antareep"
+                            class="ace-img" width="120" height="120" loading="lazy">
+                        <h4 class="ace-name">Antareep</h4>
+                        <p class="ace-country">India</p>
+                        <div class="ace-score"><span>333</span>/340</div>
+                    </div>
+                    <div class="ace-card swiper-slide">
+                        <img src="https://galvanizeme.com/wp-content/uploads/2026/03/gre-meenakshi.webp" alt="Meenakshi"
+                            class="ace-img" width="120" height="120" loading="lazy">
+                        <h4 class="ace-name">Meenakshi</h4>
+                        <p class="ace-country">India</p>
+                        <div class="ace-score"><span>333</span>/340</div>
+                    </div>
+                    <div class="ace-card swiper-slide">
+                        <img src="https://galvanizeme.com/wp-content/uploads/2026/03/gre-karan.webp" alt="Karan"
+                            class="ace-img" width="120" height="120" loading="lazy">
+                        <h4 class="ace-name">Karan</h4>
+                        <p class="ace-country">India</p>
+                        <div class="ace-score"><span>332</span>/340</div>
+                    </div>
+                    <div class="ace-card swiper-slide">
+                        <img src="https://galvanizeme.com/wp-content/uploads/2026/02/gre-jacob.webp" alt="Jacob"
+                            class="ace-img" width="120" height="120" loading="lazy">
+                        <h4 class="ace-name">Jacob</h4>
+                        <p class="ace-country">Philippines</p>
+                        <div class="ace-score"><span>331</span>/340</div>
+                    </div>
+                    <div class="ace-card swiper-slide">
+                        <img src="https://galvanizeme.com/wp-content/uploads/2026/02/gre-mukund.webp" alt="Mukund"
+                            class="ace-img" width="120" height="120" loading="lazy">
+                        <h4 class="ace-name">Mukund</h4>
+                        <p class="ace-country">India</p>
+                        <div class="ace-score"><span>331</span>/340</div>
+                    </div>
+                    <!-- Duplicated slides for loop compatibility -->
+                    <div class="ace-card swiper-slide">
+                        <img src="https://galvanizeme.com/wp-content/uploads/2026/02/gre-siddharth.webp" alt="Siddharth"
+                            class="ace-img" width="120" height="120" loading="lazy">
+                        <h4 class="ace-name">Siddharh</h4>
+                        <p class="ace-country">India</p>
+                        <div class="ace-score"><span>336</span>/340</div>
+                    </div>
+                    <div class="ace-card swiper-slide">
+                        <img src="https://galvanizeme.com/wp-content/uploads/2026/02/gre-zihad.webp" alt="Zihad"
+                            class="ace-img" width="120" height="120" loading="lazy">
+                        <h4 class="ace-name">Zihad</h4>
+                        <p class="ace-country">Bangladesh</p>
+                        <div class="ace-score"><span>336</span>/340</div>
+                    </div>
+                    <div class="ace-card swiper-slide">
+                        <img src="https://galvanizeme.com/wp-content/uploads/2026/02/gre-lakshmi.webp" alt="Lakshmi"
+                            class="ace-img" width="120" height="120" loading="lazy">
+                        <h4 class="ace-name">Lakshmi</h4>
+                        <p class="ace-country">India</p>
+                        <div class="ace-score"><span>335</span>/340</div>
+                    </div>
+                    <div class="ace-card swiper-slide">
+                        <img src="https://galvanizeme.com/wp-content/uploads/2026/02/gre-antardeep.webp" alt="Antareep"
+                            class="ace-img" width="120" height="120" loading="lazy">
+                        <h4 class="ace-name">Antareep</h4>
+                        <p class="ace-country">India</p>
+                        <div class="ace-score"><span>333</span>/340</div>
+                    </div>
+                    <div class="ace-card swiper-slide">
+                        <img src="https://galvanizeme.com/wp-content/uploads/2026/03/gre-meenakshi.webp" alt="Meenakshi"
+                            class="ace-img" width="120" height="120" loading="lazy">
+                        <h4 class="ace-name">Meenakshi</h4>
+                        <p class="ace-country">India</p>
+                        <div class="ace-score"><span>333</span>/340</div>
+                    </div>
+                    <div class="ace-card swiper-slide">
+                        <img src="https://galvanizeme.com/wp-content/uploads/2026/03/gre-karan.webp" alt="Karan"
+                            class="ace-img" width="120" height="120" loading="lazy">
+                        <h4 class="ace-name">Karan</h4>
+                        <p class="ace-country">India</p>
+                        <div class="ace-score"><span>332</span>/340</div>
+                    </div>
+                    <div class="ace-card swiper-slide">
+                        <img src="https://galvanizeme.com/wp-content/uploads/2026/02/gre-jacob.webp" alt="Jacob"
+                            class="ace-img" width="120" height="120" loading="lazy">
+                        <h4 class="ace-name">Jacob</h4>
+                        <p class="ace-country">Philippines</p>
+                        <div class="ace-score"><span>331</span>/340</div>
+                    </div>
+                    <div class="ace-card swiper-slide">
+                        <img src="https://galvanizeme.com/wp-content/uploads/2026/02/gre-mukund.webp" alt="Mukund"
+                            class="ace-img" width="120" height="120" loading="lazy">
+                        <h4 class="ace-name">Mukund</h4>
+                        <p class="ace-country">India</p>
+                        <div class="ace-score"><span>331</span>/340</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Galvanize Section -->
+    <section class="why-galvanize">
+        <div class="container">
+            <h2 class="section-title">What Drives Consistent GRE Score Improvement at Galvanize</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-box"><img
+                            src="https://galvanizeme.com/wp-content/uploads/2026/02/gre-feedback.webp" alt="Feedback"
+                            width="64" height="64" loading="lazy"></div>
+                    <h3>Test-day simulated GRE practice exams</h3>
+                    <p>Real exam-standard practice that measures readiness and builds test-day control.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-box"><img
+                            src="https://galvanizeme.com/wp-content/uploads/2026/02/gre-support.webp" alt="Support"
+                            width="64" height="64" loading="lazy"></div>
+                    <h3>Detailed Performance Analysis</h3>
+                    <p>Pinpoint areas for improvement and eliminate recurring mistakes with focused correction.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-box"><img
+                            src="https://galvanizeme.com/wp-content/uploads/2026/02/gre-manager.webp" alt="Manager"
+                            width="64" height="64" loading="lazy"></div>
+                    <h3>Personalized Roadmap with Dedicated Mentorship</h3>
+                    <p>Structured weekly targets and continuous guidance to keep preparation disciplined.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-box"><img
+                            src="https://galvanizeme.com/wp-content/uploads/2026/02/gre-video-lessons.webp"
+                            alt="Lessons" width="64" height="64" loading="lazy"></div>
+                    <h3>Accuracy-Focused Concept Strength training</h3>
+                    <p>Identify and strengthen weak areas in Quant and Verbal, turning conceptual gaps into high-scoring
+                        advantages.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-box"><img
+                            src="https://galvanizeme.com/wp-content/uploads/2026/02/gre-practice-materials.webp"
+                            alt="Materials" width="64" height="64" loading="lazy"></div>
+                    <h3>Time Management Strategy Under Real Conditions</h3>
+                    <p>Improve pacing, decision-making, and section control through timed simulations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carousel Logic -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+    <!-- Optimized JavaScript - Deferred -->
+    <script>
+        (function () {
+            const d = document; function $(s) { return d.querySelector(s) } function $$(s) { return d.querySelectorAll(s) } function ready(fn) { d.readyState !== 'loading' ? fn() : d.addEventListener('DOMContentLoaded', fn) } ready(function () {
+                // Initialize Swiper for Hero Carousel
+                const heroSwiper = new Swiper(".hero-Slider", {
+                    loop: true,
+                    slidesPerView: 1,
+                    spaceBetween: 20,
+                    autoplay: {
+                        delay: 3000,
+                        disableOnInteraction: false,
+                        pauseOnMouseEnter: false
+                    }
+                });
+
+                // Initialize Swiper for aces Testimonials
+                const acesSwiper = new Swiper(".aces-Slider", {
+                    loop: true,
+                    slidesPerView: 1,
+                    spaceBetween: 20,
+                    centeredSlides: false,
+                    autoplay: {
+                        delay: 3000,
+                        disableOnInteraction: false,
+                        pauseOnMouseEnter: false
+                    },
+                    breakpoints: {
+                        768: {
+                            slidesPerView: 2,
+                            spaceBetween: 20
+                        },
+                        1025: {
+                            slidesPerView: 4,
+                            spaceBetween: 20
+                        }
+                    }
+                });
+
+                // Initialize Swiper for Video Testimonials
+                const swiper = new Swiper(".testimonial-Slider", {
+                    loop: true,
+                    slidesPerView: 1,
+                    spaceBetween: 20,
+                    centeredSlides: false,
+                    autoplay: {
+                        delay: 3000,
+                        disableOnInteraction: false,
+                        pauseOnMouseEnter: false
+                    },
+
+                    breakpoints: {
+                        768: {
+                            slidesPerView: 2,
+                            spaceBetween: 20
+                        },
+                        1025: {
+                            slidesPerView: 4,
+                            spaceBetween: 20
+                        }
+                    },
+                    on: {
+                        init: function () {
+                            console.log('Swiper initialized');
+                        }
+                    }
+                });
+
+                const counters = $$('.counter'); function aC() { counters.forEach(c => { function uC() { const t = parseFloat(c.dataset.target), sf = c.dataset.suffix || '', ct = parseFloat(c.innerText.replace(sf, '').replace('%', '')) || 0, inc = t > 10 ? t / 100 : .1; if (ct < t) { let n = ct + inc; if (n > t) n = t; c.innerText = (t % 1 === 0 ? Math.ceil(n) : n.toFixed(1)) + sf; setTimeout(uC, 15) } else { c.innerText = t + sf } } uC() }) } const obs = new IntersectionObserver(e => { e.forEach(en => { if (en.isIntersecting) { aC(); obs.unobserve(en.target) } }) }, { threshold: .5 }); const sb = $('.stats-bar'); if (sb) obs.observe(sb); $$('.accordion-header').forEach(h => { h.addEventListener('click', function () { const it = this.parentElement, ic = this.querySelector('.accordion-icon'); it.classList.toggle('active'); ic.textContent = it.classList.contains('active') ? '-' : '+' }) }); const vM = $('#video-modal'), vIf = $('#video-modal-iframe'), mC = $('#video-modal-close'), vTr = $$('.video-trigger'); if (vM && vIf && mC) { vTr.forEach(t => t.addEventListener('click', e => { e.preventDefault(); const u = t.getAttribute('href'); let vId = ''; if (u.includes('youtube.com/watch?v=')) vId = u.split('v=')[1].split('&')[0]; else if (u.includes('youtu.be/')) vId = u.split('youtu.be/')[1].split('?')[0]; if (vId) { vIf.src = `https://www.youtube.com/embed/${vId}?autoplay=1`; vM.style.display = 'flex'; d.body.style.overflow = 'hidden' } })); const cM = () => { vM.style.display = 'none'; vIf.src = ''; d.body.style.overflow = 'auto' }; mC.addEventListener('click', cM); window.addEventListener('click', e => { if (e.target === vM) cM() }); window.addEventListener('keydown', e => { if (e.key === 'Escape' && vM.style.display === 'flex') cM() }) }
+            })
+        })();
+
+    </script>
+
+</body>
+
+</html>
