@@ -1442,12 +1442,12 @@
             }
 
             .hero {
-                padding: 40px 0 250px;
+                padding: 30px 0 250px;
             }
 
             .hero .container {
                 grid-template-columns: 1fr;
-                gap: 30px;
+                gap: 20px;
                 text-align: left;
                 padding: 0 20px;
             }
@@ -1480,13 +1480,13 @@
             }
 
             .hero-speaker-title {
-                font-size: 26px;
+                font-size: 20px;
             }
 
             .hero-carousel-card {
-                flex-direction: column;
+                flex-direction: row;
                 text-align: center;
-                gap: 20px;
+                gap: 15px;
                 padding: 20px;
             }
 
@@ -1497,8 +1497,17 @@
             }
 
             .hero-speaker-details {
-                align-items: center;
-                text-align: center;
+                align-items: start;
+                text-align: start;
+            }
+
+            .hero-speaker-name {
+                font-size: 16px;
+                line-height: 22px;
+            }
+
+            .hero-speaker-position {
+                font-size: 14px;
             }
 
             .hero-img {
@@ -1512,6 +1521,7 @@
                 margin-bottom: 10px;
             }
 
+            /* Stats Bar */
             .stats-bar {
                 grid-template-columns: 1fr;
                 margin-top: -200px;
@@ -1535,20 +1545,64 @@
                 font-size: 18px;
             }
 
+            /* About events */
             .about-events {
-                padding: 40px 0;
+                padding: 30px 0;
             }
 
             .about-grid {
-                grid-template-columns: 1fr;
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+                flex-wrap: wrap;
+                justify-content: center;
+                margin-top: 30px;
+            }
+
+            .about-card {
+                padding: 20px;
+            }
+
+            .about-card h3 {
+                font-size: 20px;
+            }
+
+            /* Upcoming Events */
+            .upcoming-events {
+                padding: 30px 0;
+            }
+
+            .events-list {
+                gap: 20px;
+                margin: 30px auto 0;
+            }
+
+            .event-card {
+                padding: 20px;
+                border-radius: 30px;
             }
 
             .event-main {
-                flex-direction: column;
+                flex-direction: column-reverse;
+                gap: 20px;
             }
 
             .event-right {
                 width: 100%;
+                margin-bottom: 0;
+            }
+
+            .event-left {
+                margin-top: 10px;
+            }
+
+            .event-title {
+                font-size: 20px;
+                margin-bottom: 15px;
+            }
+
+            .event-details {
+                margin-bottom: 30px;
             }
 
             .event-actions {
@@ -1557,24 +1611,60 @@
 
             .event-actions .btn {
                 width: 100%;
-                justify-content: center;
+                text-align: center;
+            }
+
+            .event-ribbon {
+                font-size: 14px;
+                width: 110px;
+                padding: 12px 10px 25px;
+            }
+
+            /* Benefits Section */
+            .benefits {
+                padding: 30px 0;
             }
 
             .benefits-grid {
                 grid-template-columns: 1fr;
-            }
-
-            .benefits {
-                padding: 40px 0;
+                margin-top: 30px;
+                gap: 20px;
             }
 
             .benefit-card {
                 padding: 20px;
             }
 
+            .benefit-card h3 {
+                font-size: 20px;
+            }
+
+            /* Previous Webinar Section */
+            .previous-webinars {
+                padding: 30px 0;
+            }
+
+            .webinars-carousel-container {
+                margin-top: 30px;
+            }
+
+            /* Contact Form */
+            .contact-form {
+                padding: 30px 0;
+            }
+
             .contact-form-wrapper {
                 grid-template-columns: 1fr;
                 gap: 30px;
+            }
+
+            .faq-section {
+                padding: 30px 0;
+            }
+
+            .faq-title {
+                font-size: 24px;
+                margin-bottom: 30px;
             }
 
             .faq-layout {
