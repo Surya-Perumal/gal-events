@@ -384,10 +384,10 @@
         }
 
         .stat-item p {
-            font-size: 15px;
-            color: #333;
-            line-height: 1.4;
-            max-width: 180px;
+            font-size: 16px;
+            color: var(--text-dark);
+            line-height: 26px;
+            max-width: 190px;
             margin: 0 auto;
         }
 
@@ -423,6 +423,14 @@
             padding: 30px;
             text-align: center;
             position: relative;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .aces-Slider .swiper-slide {
+            height: auto;
+            display: flex;
         }
 
         .ace-img {
@@ -889,11 +897,15 @@
             border-radius: 20px;
             overflow: hidden;
             background-color: var(--accent-blue);
-            height: auto;
             display: flex;
             flex-direction: column;
             transition: transform 0.3s ease;
             height: 100%;
+        }
+
+        .webinars-Slider .swiper-slide {
+            height: auto;
+            display: flex;
         }
 
         .webinar-thumbnail-wrapper {
@@ -1186,9 +1198,19 @@
                 flex: 0 1 calc((100% - 30px) / 2);
             }
 
+            .upcoming-events,
+            .benefits,
+            .previous-webinars,
+            .contact-form,
+            .faq-section {
+                padding: 40px 0;
+            }
+
             .benefits-grid {
                 grid-template-columns: repeat(2, 1fr);
             }
+
+
         }
 
         @media (max-width: 768px) {
